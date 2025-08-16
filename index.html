@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player de video</title>
+</head>
+<body>
+
+    <h1>Player</h1>
+    <video id="playerCustomizado" width="500">
+        <source src="media/videoplayback.mp4" type="video/mp4">
+    </video>
+     
+    <script src="js/player.js"></script>
+    
+    <div class="botoes">
+        <button onclick="playPause()">Play/Pause</button>
+        <button onclick="telacheia()">Tela cheia</button>
+
+        <button onclick="diminuirVolume()">Diminuir Volume</button>
+        <button onclick="aumentarVolume()">Aumentar Volume</button>
+        <button onclick="toggleMute()">Mute/Desmute</button>
+        <button onclick="aumentarTamanho()">Ampliar</button>
+        <button onclick="diminuirTamanho()">Reduzir</button>
+
+    </div>
+</body>
+</html>
